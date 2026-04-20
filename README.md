@@ -14,7 +14,7 @@ X(Twitter)에 몇 가지 유용한 기능들을 추가해주는 확장 프로그
 
 ### Chrome 웹 스토어
 
-*(출시 예정)*
+[Chrome 웹 스토어에서 설치](https://chromewebstore.google.com/detail/lmjfdcaknlaelipeojpajgcmcfmkfebn?utm_source=item-share-cb)
 
 ### 웨일 스토어
 
