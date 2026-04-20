@@ -53,7 +53,7 @@ function injectDownloadButton(container: Element, position: 'top' | 'bottom' = '
         showDropdown(btn, [
             { label: chrome.i18n.getMessage('downloadVideoBtn'), onClick: () => downloadMp4(videoEl as HTMLVideoElement, tweetId) },
             { label: chrome.i18n.getMessage('downloadGifBtn'), onClick: () => downloadGif(videoEl as HTMLVideoElement, tweetId) },
-        ]);
+        ], position === 'bottom' ? 'up' : 'down');
     });
 
     (container as HTMLElement).style.position = 'relative';

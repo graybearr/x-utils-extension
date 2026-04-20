@@ -1,6 +1,7 @@
 export function showDropdown(
     anchor: HTMLElement,
-    options: { label: string; onClick: () => void }[]
+    options: { label: string; onClick: () => void }[],
+    direction: 'down' | 'up' = 'down'
 ): void {
     const existing = document.querySelector('[data-xutils-dropdown]');
     if (existing) { existing.remove(); return; }
@@ -8,12 +9,14 @@ export function showDropdown(
     const dropdown = document.createElement('div');
     dropdown.setAttribute('data-xutils-dropdown', 'true');
     const rect = anchor.getBoundingClientRect();
+    const verticalStyle = direction === 'up'
+        ? `bottom: ${window.innerHeight - rect.top + 12}px;`
+        : `top: ${rect.bottom + 12}px;`;
     dropdown.style.cssText = `
         position: fixed;
-        top: ${rect.bottom + 4}px;
-        left: ${rect.left + rect.width / 2}px;
-        transform: translateX(-50%);
-        background: rgba(0, 0, 0, 0.85);
+        ${verticalStyle}
+        right: ${window.innerWidth - rect.right + 8}px;
+        background: rgba(0, 0, 0, 0.75);
         backdrop-filter: blur(12px);
         border-radius: 12px;
         overflow: hidden;
