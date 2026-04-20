@@ -1,6 +1,6 @@
 import { showDropdown } from '../utils/dropdown';
 import { downloadMp4, downloadGif } from '../utils/download';
-import { getTweetIdFromArticle } from '../utils/tweet';
+import { getTweetInfoFromArticle } from '../utils/tweet';
 import { showToast } from '../utils/toast';
 
 function injectDownloadButton(container: Element, position: 'top' | 'bottom' = 'top'): void {
@@ -44,7 +44,7 @@ function injectDownloadButton(container: Element, position: 'top' | 'bottom' = '
         e.preventDefault();
         const article = container.closest('article');
         const tweetId = article
-            ? getTweetIdFromArticle(article)
+            ? getTweetInfoFromArticle(article)?.tweetId ?? null
             : location.pathname.match(/\/status\/(\d+)/)?.[1] ?? null;
         if (!tweetId) {
             showToast(chrome.i18n.getMessage('NoTweetIdToast'));
