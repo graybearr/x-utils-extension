@@ -30,6 +30,8 @@ export function createMenuItem(menu: Element, options: MenuItemOptions): Element
     item.addEventListener('click', (e) => {
         e.stopPropagation();
         options.onClick();
+        const backdrop = item.closest('[role="menu"]')?.parentElement?.firstElementChild;
+        (backdrop as HTMLElement)?.click();
     });
 
     item.addEventListener('mouseenter', () => {
