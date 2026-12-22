@@ -99,6 +99,16 @@ input:checked + .slider::before {
 .accordion-content.open {
     max-height: 200px;
 }
+#linkServicePanel.open {
+    max-height: 300px;
+}
+.item:has(.toggle input:disabled) {
+    opacity: 0.6;
+}
+.toggle input:disabled + .slider {
+    background: #939393;
+    cursor: not-allowed;
+}
 .accordion-inner {
     padding: 8px 0 4px 0;
     display: flex;
@@ -161,4 +171,51 @@ input:checked + .slider::before {
     background: #26292c;
     padding: 2px 8px;
     border-radius: 9999px;
+}
+
+#updateNotice:not([hidden]) {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 14px 12px;
+    background: #1d9bf0;
+    z-index: 1;
+}
+#updateMessage {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+#releaseNotes {
+    margin-left: auto;
+    color: inherit;
+    font-size: 11px;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+}
+#releaseNotes::after {
+    content: "↗";
+    display: inline-block;
+    margin-left: 2px;
+}
+#releaseNotes:hover {
+    text-decoration: underline;
+}
+#dismissUpdate {
+    display: grid;
+    place-items: center;
+    margin-left: 4px;
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
+    background: transparent;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
 }

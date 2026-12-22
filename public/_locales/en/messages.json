@@ -6,7 +6,7 @@
         "message": "Add some useful features to X (Twitter)."
     },
     "viewQuotesTitle": {
-        "message": "Show View Quotes button"
+        "message": "Show View Quotes Button"
     },
     "viewQuotesDesc": {
         "message": "Display the View Quotes button when clicking the Repost button."
@@ -15,16 +15,28 @@
         "message": "View Quotes"
     },
     "fixTweetTitle": {
-        "message": "Show Copy FixTweet Link Button"
+        "message": "Show Copy Embed Link Button"
     },
     "fixTweetDesc": {
-        "message": "Display the Copy FixTweet Link button when clicking the Share button."
+        "message": "Display the Copy Embed Link button when clicking the Share button."
+    },
+    "linkServiceTitle": {
+        "message": "Embed Service"
+    },
+    "linkServiceDesc": {
+        "message": "Choose the domain for embed links.\n- FxTwitter: Default, recommended\n- vxTwitter: Alternative, no translation support"
+    },
+    "autoTranslateTitle": {
+        "message": "Apply Automatic Translation"
+    },
+    "autoTranslateDesc": {
+        "message": "Translate the embed when you copy a post that Grok automatically translated."
     },
     "fixTweetBtn": {
-        "message": "Copy FixTweet Link"
+        "message": "Copy $1 Link"
     },
     "fixTweetToast": {
-        "message": "FixTweet link copied"
+        "message": "$1 link copied"
     },
     "gifDownloadTitle": {
         "message": "Download GIF"
@@ -36,7 +48,7 @@
         "message": "GIF Quality Settings"
     },
     "gifQualityDesc": {
-        "message": "Select the quality of the GIF image to download.\n- Low (320p, 8fps / Fast, Small)\n- Medium (480p, 15fps / Medium)\n- High (Original / Slow, Large)"
+        "message": "Select the quality of the GIF image to download.\n- Low: 320p / 8fps (Fast, small file)\n- Medium: 480p / 15fps (Balanced)\n- High: Original (Slow, large file)"
     },
     "gifQualityLow": {
         "message": "Low"
@@ -70,6 +82,12 @@
     },
     "gifSavedToast": {
         "message": "GIF file saved"
+    },
+    "updateMessage": {
+        "message": "Successfully updated to v$1."
+    },
+    "releaseNotesBtn": {
+        "message": "What’s new"
     },
     "feedbackBtn": {
         "message": "Send Feedback"

@@ -15,16 +15,28 @@
         "message": "引用を表示"
     },
     "fixTweetTitle": {
-        "message": "FixTweetリンクをコピーボタンを表示"
+        "message": "埋め込みリンクをコピーボタンを表示"
     },
     "fixTweetDesc": {
-        "message": "共有ボタンをクリックした際に、FixTweetリンクのコピーボタンを表示します。"
+        "message": "共有ボタンをクリックした際に、埋め込みリンクのコピーボタンを表示します。"
+    },
+    "linkServiceTitle": {
+        "message": "埋め込みサービスを選択"
+    },
+    "linkServiceDesc": {
+        "message": "埋め込みリンクに使用するドメインを選択します。\n- FxTwitter: デフォルト、推奨\n- vxTwitter: 代替サービス、翻訳非対応"
+    },
+    "autoTranslateTitle": {
+        "message": "自動翻訳を適用"
+    },
+    "autoTranslateDesc": {
+        "message": "Grokが自動翻訳したポストをコピーすると、埋め込みにも翻訳を適用します。"
     },
     "fixTweetBtn": {
-        "message": "FixTweetリンクをコピー"
+        "message": "$1リンクをコピー"
     },
     "fixTweetToast": {
-        "message": "FixTweetリンクをコピーしました"
+        "message": "$1リンクをコピーしました"
     },
     "gifDownloadTitle": {
         "message": "GIFダウンロード"
@@ -36,7 +48,7 @@
         "message": "ダウンロード品質"
     },
     "gifQualityDesc": {
-        "message": "ダウンロードするGIF画像の品質を選択します。\n- 低（320p, 8fps / 速い、低容量）\n- 中（480p, 15fps / 中間）\n- 高（オリジナル / 遅い、大容量）"
+        "message": "ダウンロードするGIF画像の品質を選択します。\n- 低: 320p / 8fps（高速、小容量）\n- 中: 480p / 15fps（標準）\n- 高: オリジナル（低速、大容量）"
     },
     "gifQualityLow": {
         "message": "低"
@@ -70,6 +82,12 @@
     },
     "gifSavedToast": {
         "message": "GIFファイルを保存しました"
+    },
+    "updateMessage": {
+        "message": "v$1 に正常に更新されました。"
+    },
+    "releaseNotesBtn": {
+        "message": "変更点"
     },
     "feedbackBtn": {
         "message": "フィードバックを送信"

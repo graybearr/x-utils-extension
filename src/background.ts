@@ -3,6 +3,13 @@ import { logger } from './content/utils/logger';
 let offscreenPort: chrome.runtime.Port | null = null;
 let offscreenReadyResolve: (() => void) | null = null;
 
+chrome.runtime.onInstalled.addListener(({ reason, previousVersion }) => {
+    const version = chrome.runtime.getManifest().version;
+    if (reason === 'update' && previousVersion !== version) {
+        chrome.storage.local.set({ updateVersion: version });
+    }
+});
+
 chrome.runtime.onConnect.addListener((port) => {
     if (port.name !== 'offscreen') return;
     offscreenPort = port;

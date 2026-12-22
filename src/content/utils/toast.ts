@@ -4,7 +4,7 @@ export function showToast(message: string, persistent: boolean = false): void {
 
     const toast = document.createElement('div');
     toast.setAttribute('data-fxtweet-toast', 'true');
-    toast.textContent = message + ' @X Utils';
+    toast.textContent = message + ' @𝕏 Utils';
     toast.style.cssText = `
         position: fixed;
         bottom: 32px;

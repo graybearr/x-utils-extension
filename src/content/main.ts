@@ -5,7 +5,7 @@ import { initGifDownload } from './features/gifDownload';
 const cachedSettings: Record<string, boolean> = {
     viewquotes: true,
     fixtweet: true,
-    gifdownload: true,
+    gifdownload: false,
 };
 
 chrome.storage.sync.get(cachedSettings, (settings) => {
