@@ -75,5 +75,26 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 버전 표시
     const version = document.querySelector("#version");
-    if (version) version.textContent = `v${chrome.runtime.getManifest().version}`;
+    const currentVersion = chrome.runtime.getManifest().version;
+    if (version) version.textContent = `v${currentVersion}`;
+
+    // 업데이트 알림
+    chrome.storage.local.get('updateVersion', (settings) => {
+        if (settings.updateVersion !== currentVersion) return;
+
+        const notice = document.getElementById('updateNotice')!;
+        const link = document.getElementById('releaseNotes') as HTMLAnchorElement;
+        const close = document.getElementById('dismissUpdate')!;
+        link.href = `https://github.com/graybearr/x-utils-extension/blob/v${currentVersion}/RELEASE_NOTES.md`;
+        document.getElementById('updateMessage')!.textContent = chrome.i18n.getMessage('updateMessage', currentVersion);
+        notice.hidden = false;
+
+        function dismissUpdate() {
+            notice.hidden = true;
+            chrome.storage.local.remove('updateVersion');
+        }
+
+        close.addEventListener('click', dismissUpdate);
+        link.addEventListener('click', dismissUpdate);
+    });
 });

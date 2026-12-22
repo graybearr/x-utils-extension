@@ -83,6 +83,12 @@
     "gifSavedToast": {
         "message": "GIF 已保存"
     },
+    "updateMessage": {
+        "message": "已成功更新至 v$1。"
+    },
+    "releaseNotesBtn": {
+        "message": "更新内容"
+    },
     "feedbackBtn": {
         "message": "发送反馈"
     }

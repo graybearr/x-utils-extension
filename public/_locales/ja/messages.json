@@ -83,6 +83,12 @@
     "gifSavedToast": {
         "message": "GIFファイルを保存しました"
     },
+    "updateMessage": {
+        "message": "v$1 に正常に更新されました。"
+    },
+    "releaseNotesBtn": {
+        "message": "変更点"
+    },
     "feedbackBtn": {
         "message": "フィードバックを送信"
     }

@@ -83,6 +83,12 @@
     "gifSavedToast": {
         "message": "GIF guardado"
     },
+    "updateMessage": {
+        "message": "Actualizado a v$1 con éxito."
+    },
+    "releaseNotesBtn": {
+        "message": "Novedades"
+    },
     "feedbackBtn": {
         "message": "Enviar comentarios"
     }

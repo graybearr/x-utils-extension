@@ -83,6 +83,12 @@
     "gifSavedToast": {
         "message": "GIF 파일을 저장함"
     },
+    "updateMessage": {
+        "message": "v$1으로 업데이트되었습니다."
+    },
+    "releaseNotesBtn": {
+        "message": "변경 사항 보기"
+    },
     "feedbackBtn": {
         "message": "피드백 보내기"
     }
