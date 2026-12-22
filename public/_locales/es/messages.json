@@ -1,0 +1,89 @@
+{
+    "appName": {
+        "message": "X Utils"
+    },
+    "appDescription": {
+        "message": "Añade funciones útiles a X (Twitter)."
+    },
+    "viewQuotesTitle": {
+        "message": "Mostrar el botón «Ver citas»"
+    },
+    "viewQuotesDesc": {
+        "message": "Muestra el botón «Ver citas» en el menú de reposts."
+    },
+    "viewQuotesBtn": {
+        "message": "Ver citas"
+    },
+    "fixTweetTitle": {
+        "message": "Mostrar «Copiar enlace de inserción»"
+    },
+    "fixTweetDesc": {
+        "message": "Muestra el botón «Copiar enlace de inserción» en el menú para compartir."
+    },
+    "linkServiceTitle": {
+        "message": "Servicio de inserción"
+    },
+    "linkServiceDesc": {
+        "message": "Elige el dominio de los enlaces.\n- FxTwitter: predeterminado y recomendado\n- vxTwitter: alternativa sin traducción"
+    },
+    "autoTranslateTitle": {
+        "message": "Aplicar traducción automática"
+    },
+    "autoTranslateDesc": {
+        "message": "Al copiar un post traducido automáticamente por Grok, se traduce también el post insertado."
+    },
+    "fixTweetBtn": {
+        "message": "Copiar enlace de $1"
+    },
+    "fixTweetToast": {
+        "message": "Enlace de $1 copiado"
+    },
+    "gifDownloadTitle": {
+        "message": "Descargar GIF"
+    },
+    "gifDownloadDesc": {
+        "message": "Muestra el botón de descarga al pasar el cursor sobre un GIF."
+    },
+    "gifQualityTitle": {
+        "message": "Calidad del GIF"
+    },
+    "gifQualityDesc": {
+        "message": "Elige la calidad del GIF que vas a descargar.\n- Baja: 320p / 8fps (rápido, archivo pequeño)\n- Media: 480p / 15fps (equilibrada)\n- Alta: original (lento, archivo grande)"
+    },
+    "gifQualityLow": {
+        "message": "Baja"
+    },
+    "gifQualityMedium": {
+        "message": "Media"
+    },
+    "gifQualityHigh": {
+        "message": "Alta"
+    },
+    "downloadVideoBtn": {
+        "message": "Descargar vídeo"
+    },
+    "downloadGifBtn": {
+        "message": "Descargar GIF"
+    },
+    "NoTweetIdToast": {
+        "message": "No se pudo obtener el ID del post"
+    },
+    "loadFfmpegToast": {
+        "message": "Cargando FFmpeg…"
+    },
+    "mp4SavedToast": {
+        "message": "Vídeo guardado"
+    },
+    "gifConvertToast": {
+        "message": "Convirtiendo a GIF…"
+    },
+    "gifFailedToast": {
+        "message": "Error al convertir a GIF"
+    },
+    "gifSavedToast": {
+        "message": "GIF guardado"
+    },
+    "feedbackBtn": {
+        "message": "Enviar comentarios"
+    }
+}

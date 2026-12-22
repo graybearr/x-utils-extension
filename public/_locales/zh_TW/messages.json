@@ -1,0 +1,89 @@
+{
+    "appName": {
+        "message": "X Utils"
+    },
+    "appDescription": {
+        "message": "為 X（Twitter）新增實用功能。"
+    },
+    "viewQuotesTitle": {
+        "message": "顯示「查看引用」按鈕"
+    },
+    "viewQuotesDesc": {
+        "message": "點選轉發按鈕時，在選單中顯示「查看引用」按鈕。"
+    },
+    "viewQuotesBtn": {
+        "message": "查看引用"
+    },
+    "fixTweetTitle": {
+        "message": "顯示「複製嵌入連結」按鈕"
+    },
+    "fixTweetDesc": {
+        "message": "點選分享按鈕時，在選單中顯示「複製嵌入連結」按鈕。"
+    },
+    "linkServiceTitle": {
+        "message": "選擇嵌入服務"
+    },
+    "linkServiceDesc": {
+        "message": "選擇嵌入連結使用的網域。\n- FxTwitter：預設，建議使用\n- vxTwitter：備用服務，不支援翻譯"
+    },
+    "autoTranslateTitle": {
+        "message": "套用自動翻譯"
+    },
+    "autoTranslateDesc": {
+        "message": "複製經 Grok 自動翻譯的貼文時，嵌入的貼文也會顯示譯文。"
+    },
+    "fixTweetBtn": {
+        "message": "複製 $1 連結"
+    },
+    "fixTweetToast": {
+        "message": "已複製 $1 連結"
+    },
+    "gifDownloadTitle": {
+        "message": "下載 GIF"
+    },
+    "gifDownloadDesc": {
+        "message": "將滑鼠游標移到 GIF 上時顯示下載按鈕。"
+    },
+    "gifQualityTitle": {
+        "message": "GIF 畫質設定"
+    },
+    "gifQualityDesc": {
+        "message": "選擇要下載的 GIF 畫質。\n- 低：320p / 8fps（速度快，檔案小）\n- 中：480p / 15fps（均衡）\n- 高：原始畫質（速度慢，檔案大）"
+    },
+    "gifQualityLow": {
+        "message": "低"
+    },
+    "gifQualityMedium": {
+        "message": "中"
+    },
+    "gifQualityHigh": {
+        "message": "高"
+    },
+    "downloadVideoBtn": {
+        "message": "下載影片"
+    },
+    "downloadGifBtn": {
+        "message": "下載 GIF"
+    },
+    "NoTweetIdToast": {
+        "message": "無法取得貼文 ID"
+    },
+    "loadFfmpegToast": {
+        "message": "正在載入 FFmpeg…"
+    },
+    "mp4SavedToast": {
+        "message": "已儲存影片"
+    },
+    "gifConvertToast": {
+        "message": "正在轉換為 GIF…"
+    },
+    "gifFailedToast": {
+        "message": "GIF 轉換失敗"
+    },
+    "gifSavedToast": {
+        "message": "已儲存 GIF"
+    },
+    "feedbackBtn": {
+        "message": "傳送意見回饋"
+    }
+}

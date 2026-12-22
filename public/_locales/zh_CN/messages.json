@@ -1,0 +1,89 @@
+{
+    "appName": {
+        "message": "X Utils"
+    },
+    "appDescription": {
+        "message": "为 X（Twitter）添加实用功能。"
+    },
+    "viewQuotesTitle": {
+        "message": "显示“查看引用”按钮"
+    },
+    "viewQuotesDesc": {
+        "message": "点击转发按钮时，在菜单中显示“查看引用”按钮。"
+    },
+    "viewQuotesBtn": {
+        "message": "查看引用"
+    },
+    "fixTweetTitle": {
+        "message": "显示“复制嵌入链接”按钮"
+    },
+    "fixTweetDesc": {
+        "message": "点击分享按钮时，在菜单中显示“复制嵌入链接”按钮。"
+    },
+    "linkServiceTitle": {
+        "message": "选择嵌入服务"
+    },
+    "linkServiceDesc": {
+        "message": "选择嵌入链接使用的域名。\n- FxTwitter：默认，推荐\n- vxTwitter：备用服务，不支持翻译"
+    },
+    "autoTranslateTitle": {
+        "message": "应用自动翻译"
+    },
+    "autoTranslateDesc": {
+        "message": "复制经 Grok 自动翻译的帖子时，嵌入的帖子也会显示译文。"
+    },
+    "fixTweetBtn": {
+        "message": "复制 $1 链接"
+    },
+    "fixTweetToast": {
+        "message": "已复制 $1 链接"
+    },
+    "gifDownloadTitle": {
+        "message": "下载 GIF"
+    },
+    "gifDownloadDesc": {
+        "message": "将鼠标悬停在 GIF 上时显示下载按钮。"
+    },
+    "gifQualityTitle": {
+        "message": "GIF 质量设置"
+    },
+    "gifQualityDesc": {
+        "message": "选择要下载的 GIF 的质量。\n- 低：320p / 8fps（速度快，文件小）\n- 中：480p / 15fps（均衡）\n- 高：原始画质（速度慢，文件大）"
+    },
+    "gifQualityLow": {
+        "message": "低"
+    },
+    "gifQualityMedium": {
+        "message": "中"
+    },
+    "gifQualityHigh": {
+        "message": "高"
+    },
+    "downloadVideoBtn": {
+        "message": "下载视频"
+    },
+    "downloadGifBtn": {
+        "message": "下载 GIF"
+    },
+    "NoTweetIdToast": {
+        "message": "无法获取帖子 ID"
+    },
+    "loadFfmpegToast": {
+        "message": "正在加载 FFmpeg…"
+    },
+    "mp4SavedToast": {
+        "message": "视频已保存"
+    },
+    "gifConvertToast": {
+        "message": "正在转换为 GIF…"
+    },
+    "gifFailedToast": {
+        "message": "GIF 转换失败"
+    },
+    "gifSavedToast": {
+        "message": "GIF 已保存"
+    },
+    "feedbackBtn": {
+        "message": "发送反馈"
+    }
+}
