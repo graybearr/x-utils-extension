@@ -6,7 +6,7 @@ X(Twitter)에 몇 가지 유용한 기능들을 추가해주는 확장 프로그
 
 **인용 보기 버튼** - 재게시 버튼을 클릭하면 인용 보기 버튼이 메뉴에 추가됩니다.
 
-**FixTweet 링크 복사** - 공유 버튼을 통해 [FixTweet](https://github.com/FixTweet/FxTwitter) 링크를 클립보드에 복사합니다.
+**임베드 링크 복사** - 공유 버튼을 통해 [FxTwitter](https://github.com/FxEmbed/FxEmbed) 또는 [vxTwitter](https://github.com/dylanpdx/BetterTwitFix) 링크를 클립보드에 복사합니다.
 
 **GIF 다운로드** - X에 업로드된 GIF를 동영상 또는 GIF로 변환하여 다운로드합니다.
 
