@@ -99,6 +99,16 @@ input:checked + .slider::before {
 .accordion-content.open {
     max-height: 200px;
 }
+#linkServicePanel.open {
+    max-height: 300px;
+}
+.item:has(.toggle input:disabled) {
+    opacity: 0.6;
+}
+.toggle input:disabled + .slider {
+    background: #939393;
+    cursor: not-allowed;
+}
 .accordion-inner {
     padding: 8px 0 4px 0;
     display: flex;

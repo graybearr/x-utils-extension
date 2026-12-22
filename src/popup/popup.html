@@ -18,15 +18,40 @@
                     <span class="slider"></span>
                 </label>
             </div>
-            <div class="item">
-                <div class="item-text">
-                    <span class="item-title" data-i18n="fixTweetTitle"></span>
+            <div class="item accordion">
+                <div class="item-text" id="fixTweetHeader">
+                    <div class="accordion-title">
+                        <span class="item-title" data-i18n="fixTweetTitle"></span>
+                        <svg class="accordion-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </div>
                     <span class="item-desc" data-i18n="fixTweetDesc"></span>
                 </div>
                 <label class="toggle">
                     <input type="checkbox" id="fixtweet">
                     <span class="slider"></span>
                 </label>
+            </div>
+            <div class="accordion-content" id="linkServicePanel">
+                <div class="accordion-inner">
+                    <span class="item-title" data-i18n="linkServiceTitle"></span>
+                    <span class="item-desc" data-i18n="linkServiceDesc"></span>
+                    <div class="quality-buttons">
+                        <button class="quality-btn" data-service="FxTwitter">FxTwitter</button>
+                        <button class="quality-btn" data-service="VxTwitter">vxTwitter</button>
+                    </div>
+                    <div class="item">
+                        <div class="item-text">
+                            <label class="item-title" for="autoTranslate" data-i18n="autoTranslateTitle"></label>
+                            <span class="item-desc" data-i18n="autoTranslateDesc"></span>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" id="autoTranslate">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
             </div>
             <div class="item accordion">
                 <div class="item-text" id="gifDownloadHeader">
